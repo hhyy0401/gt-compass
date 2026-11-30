@@ -1,23 +1,14 @@
 {
-  "fetchedAt": "2026-11-29T16:48:42.807Z",
+  "fetchedAt": "2026-11-30T20:57:29.148Z",
   "sourceStatus": {
     "braves": "ok (0)",
-    "aso": "ok (28)",
+    "aso": "ok (27)",
     "musical": "ok (7)",
     "high": "ok (11)",
     "kpop": "ok (7)"
   },
-  "count": 53,
+  "count": 52,
   "events": [
-    {
-      "id": "aso-vvG1zZ_klO7udo",
-      "title": "🎻 Elf In Concert: Live With The Atlanta Symphony Orchestra",
-      "start": "2026-11-29T20:00:00Z",
-      "category": "aso",
-      "source": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/elf-in-concert-live-with-the-atlanta-georgia-11-29-2026/event/0E00646AE010D0D1",
-      "desc": "Atlanta Symphony Hall · Classical"
-    },
     {
       "id": "aso-vvG1zZ_uxJqtyC",
       "title": "🎻 Music from Carmen and Roméo and Juliet",
