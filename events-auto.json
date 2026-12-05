@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-04T16:42:53.968Z",
+  "fetchedAt": "2026-12-05T16:53:59.465Z",
   "sourceStatus": {
     "braves": "ok (0)",
-    "aso": "ok (26)",
+    "aso": "ok (27)",
     "musical": "ok (7)",
     "high": "ok (12)",
     "kpop": "ok (7)"
   },
-  "count": 52,
+  "count": 53,
   "events": [
     {
       "id": "kpop-vvG1zZ_pKi0kAX",
@@ -386,6 +386,15 @@
       "source": "high.org",
       "url": "https://high.org/visit",
       "desc": "매월 둘째 일요일 무료 입장 (사전 예약 권장)."
+    },
+    {
+      "id": "aso-vvG1zZ_uNidKwq",
+      "title": "🎻 Prokofiev's Fourth Symphony",
+      "start": "2027-05-14T00:00:00Z",
+      "category": "aso",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/prokofievs-fourth-symphony-atlanta-georgia-05-13-2027/event/0E0064D8EC0D3C9D",
+      "desc": "Atlanta Symphony Hall · Classical"
     },
     {
       "id": "fox-Z7r9jZ1A7OSZK",
