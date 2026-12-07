@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T16:53:33.313Z",
+  "fetchedAt": "2026-12-07T21:32:28.060Z",
   "sourceStatus": {
     "braves": "ok (0)",
     "aso": "ok (26)",
@@ -9,15 +9,6 @@
   },
   "count": 50,
   "events": [
-    {
-      "id": "aso-vvG1zZ_2S-acBy",
-      "title": "🎻 Family Concert: Winter Wonderland",
-      "start": "2026-12-06T18:30:00Z",
-      "category": "aso",
-      "source": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/family-concert-winter-wonderland-atlanta-georgia-12-06-2026/event/0E0064FCE126DEB9",
-      "desc": "Atlanta Symphony Hall · Classical"
-    },
     {
       "id": "aso-vvG1zZ_1M_raEM",
       "title": "🎻 Christmas with the ASO",
@@ -377,6 +368,15 @@
       "source": "Ticketmaster",
       "url": "https://www.ticketmaster.com/the-bodyguard-touring-tickets/artist/1721733",
       "desc": "Fox Theatre Atlanta"
+    },
+    {
+      "id": "aso-vvG1zZ_uNiDdBB",
+      "title": "🎻 Adagio for Strings with the ASO",
+      "start": "2027-05-21T00:00:00Z",
+      "category": "aso",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/adagio-for-strings-with-the-aso-atlanta-georgia-05-20-2027/event/0E0064D8ECEC3EBA",
+      "desc": "Atlanta Symphony Hall · Classical"
     },
     {
       "id": "kpop-vvG1zZ_phZq3g7",
