@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-09T23:12:08.002Z",
+  "fetchedAt": "2026-12-11T01:16:04.980Z",
   "sourceStatus": {
     "braves": "ok (0)",
-    "aso": "ok (26)",
+    "aso": "ok (27)",
     "musical": "ok (7)",
     "high": "ok (12)",
-    "kpop": "ok (5)"
+    "kpop": "ok (6)"
   },
-  "count": 50,
+  "count": 52,
   "events": [
     {
       "id": "aso-vvG1zZ_1M_raEM",
@@ -244,6 +244,15 @@
       "desc": "매월 둘째 일요일 무료 입장 (사전 예약 권장)."
     },
     {
+      "id": "kpop-vvG1zZ_bJnzn7U",
+      "title": "🎤 JUSTB - K-POP RAVE 2027 | NORTH AMERICA TOUR",
+      "start": "2027-03-17T23:30:00Z",
+      "category": "kpop",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/justb-kpop-rave-2027-north-america-atlanta-georgia-03-17-2027/event/0E006589AAE2A136",
+      "desc": "Center Stage Theater"
+    },
+    {
       "id": "aso-vvG1zZ_uNpJ2Pd",
       "title": "🎻 Mozart + Mendelssohn",
       "start": "2027-03-19T00:00:00Z",
@@ -376,6 +385,15 @@
       "category": "aso",
       "source": "Ticketmaster",
       "url": "https://www.ticketmaster.com/adagio-for-strings-with-the-aso-atlanta-georgia-05-20-2027/event/0E0064D8ECEC3EBA",
+      "desc": "Atlanta Symphony Hall · Classical"
+    },
+    {
+      "id": "aso-vvG1zZ_uNRj78F",
+      "title": "🎻 Brahms Revealed Finale",
+      "start": "2027-05-28T00:00:00Z",
+      "category": "aso",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/brahms-revealed-finale-atlanta-georgia-05-27-2027/event/0E0064D8EF704408",
       "desc": "Atlanta Symphony Hall · Classical"
     },
     {
