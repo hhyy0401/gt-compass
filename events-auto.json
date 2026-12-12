@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-12T01:17:19.499Z",
+  "fetchedAt": "2026-12-12T23:49:49.646Z",
   "sourceStatus": {
     "braves": "ok (0)",
     "aso": "ok (28)",
     "musical": "ok (7)",
     "high": "ok (12)",
-    "kpop": "ok (8)"
+    "kpop": "ok (9)"
   },
-  "count": 55,
+  "count": 56,
   "events": [
     {
       "id": "aso-vvG1zZ_1M_r_EH",
@@ -269,6 +269,15 @@
       "source": "Ticketmaster",
       "url": "https://www.ticketmaster.com/mozart-mendelssohn-atlanta-georgia-03-18-2027/event/0E0064D8D698F943",
       "desc": "Atlanta Symphony Hall · Classical"
+    },
+    {
+      "id": "kpop-Z7r9jZ1AAkvqe",
+      "title": "🎤 Forever K-Pop",
+      "start": "2027-03-25T23:00:00Z",
+      "category": "kpop",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkvqe",
+      "desc": "Sandy Springs Performing Arts Center"
     },
     {
       "id": "aso-vvG1zZ_o5EPsok",
