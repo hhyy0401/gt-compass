@@ -1,21 +1,21 @@
 {
-  "fetchedAt": "2026-12-11T01:16:04.980Z",
+  "fetchedAt": "2026-12-12T01:17:19.499Z",
   "sourceStatus": {
     "braves": "ok (0)",
-    "aso": "ok (27)",
+    "aso": "ok (28)",
     "musical": "ok (7)",
     "high": "ok (12)",
-    "kpop": "ok (6)"
+    "kpop": "ok (8)"
   },
-  "count": 52,
+  "count": 55,
   "events": [
     {
-      "id": "aso-vvG1zZ_1M_raEM",
+      "id": "aso-vvG1zZ_1M_r_EH",
       "title": "🎻 Christmas with the ASO",
-      "start": "2026-12-11T01:00:00Z",
+      "start": "2026-12-12T20:00:00Z",
       "category": "aso",
       "source": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/christmas-with-the-aso-atlanta-georgia-12-10-2026/event/0E0064ADD97899F7",
+      "url": "https://www.ticketmaster.com/christmas-with-the-aso-atlanta-georgia-12-12-2026/event/0E0064ADD97999FC",
       "desc": "Atlanta Symphony Hall · Classical"
     },
     {
@@ -98,6 +98,15 @@
       "source": "Ticketmaster",
       "url": "https://www.ticketmaster.com/boop-the-musical-touring-tickets/artist/4248974",
       "desc": "Fox Theatre Atlanta"
+    },
+    {
+      "id": "kpop-vvG1zZ_bm9vkWc",
+      "title": "🎤 2027 ALL(H)OURS 1st World Tour \"RISE UP\" in North America",
+      "start": "2027-01-14T00:30:00Z",
+      "category": "kpop",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/2027-allhours-1st-world-tour-rise-atlanta-georgia-01-13-2027/event/0E00658B97046F6D",
+      "desc": "Center Stage Theater"
     },
     {
       "id": "aso-vvG1zZ_uxBuHLL",
@@ -397,6 +406,15 @@
       "desc": "Atlanta Symphony Hall · Classical"
     },
     {
+      "id": "aso-vvG1zZ_uNmp7F7",
+      "title": "🎻 Rachmaninoff + Tchaikovsky",
+      "start": "2027-06-04T00:00:00Z",
+      "category": "aso",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/rachmaninoff-tchaikovsky-atlanta-georgia-06-03-2027/event/0E0064D8EE584204",
+      "desc": "Atlanta Symphony Hall · Classical"
+    },
+    {
       "id": "kpop-vvG1zZ_phZq3g7",
       "title": "🎤 Stray Kids World Tour [RUN IT ATLANTA]",
       "start": "2027-06-08T23:30:00Z",
@@ -430,6 +448,15 @@
       "category": "kpop",
       "source": "Ticketmaster",
       "url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-atlanta-georgia-07-10-2027/event/0E006565CE724E36",
+      "desc": "State Farm Arena"
+    },
+    {
+      "id": "kpop-vvG1zZ_bxMiMIz",
+      "title": "🎤 DELTA SKY360 CLUB GOLDEN SOCIAL FOR KPOP DEMON HUNTERS",
+      "start": "2027-07-10T18:00:00Z",
+      "category": "kpop",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/delta-sky360-club-golden-social-for-atlanta-georgia-07-10-2027/event/0E006588B7B37A38",
       "desc": "State Farm Arena"
     },
     {
