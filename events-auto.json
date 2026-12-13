@@ -1,23 +1,14 @@
 {
-  "fetchedAt": "2026-12-12T23:49:49.646Z",
+  "fetchedAt": "2026-12-13T23:35:03.441Z",
   "sourceStatus": {
     "braves": "ok (0)",
-    "aso": "ok (28)",
+    "aso": "ok (29)",
     "musical": "ok (7)",
     "high": "ok (12)",
     "kpop": "ok (9)"
   },
-  "count": 56,
+  "count": 57,
   "events": [
-    {
-      "id": "aso-vvG1zZ_1M_r_EH",
-      "title": "🎻 Christmas with the ASO",
-      "start": "2026-12-12T20:00:00Z",
-      "category": "aso",
-      "source": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/christmas-with-the-aso-atlanta-georgia-12-12-2026/event/0E0064ADD97999FC",
-      "desc": "Atlanta Symphony Hall · Classical"
-    },
     {
       "id": "high-secondsun-2026-12-13",
       "title": "🎨 High Museum 무료 입장 (Second Sundays)",
@@ -26,6 +17,15 @@
       "source": "high.org",
       "url": "https://high.org/visit",
       "desc": "매월 둘째 일요일 무료 입장 (사전 예약 권장)."
+    },
+    {
+      "id": "aso-vvG1zZ_1M_ryI2",
+      "title": "🎻 Christmas with the ASO",
+      "start": "2026-12-13T20:00:00Z",
+      "category": "aso",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/christmas-with-the-aso-atlanta-georgia-12-13-2026/event/0E0064ADD97B9A0F",
+      "desc": "Atlanta Symphony Hall · Classical"
     },
     {
       "id": "fox-Z7r9jZ1A7OPaF",
@@ -449,6 +449,15 @@
       "source": "high.org",
       "url": "https://high.org/visit",
       "desc": "매월 둘째 일요일 무료 입장 (사전 예약 권장)."
+    },
+    {
+      "id": "aso-vvG1zZ_bKDbxLR",
+      "title": "🎻 TRANSformation With The Atlanta Gay Men's Chorus And The ASO",
+      "start": "2027-06-18T23:00:00Z",
+      "category": "aso",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/transformation-with-the-atlanta-gay-mens-atlanta-georgia-06-18-2027/event/0E006584FB6227EF",
+      "desc": "Atlanta Symphony Hall · Classical"
     },
     {
       "id": "kpop-vvG1zZ_p9Cj0zU",
