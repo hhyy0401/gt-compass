@@ -1,27 +1,18 @@
 {
-  "fetchedAt": "2026-12-16T18:44:10.981Z",
+  "fetchedAt": "2026-12-17T14:56:56.091Z",
   "sourceStatus": {
     "braves": "ok (0)",
-    "aso": "ok (28)",
+    "aso": "ok (27)",
     "musical": "ok (7)",
     "high": "ok (11)",
     "kpop": "ok (9)"
   },
-  "count": 55,
+  "count": 54,
   "events": [
     {
-      "id": "aso-vvG1zZ_KeIFcOm",
-      "title": "🎻 Kristin Chenoweth With The Atlanta Symphony Orchestra",
-      "start": "2026-12-17T00:30:00Z",
-      "category": "aso",
-      "source": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/kristin-chenoweth-with-the-atlanta-symphony-atlanta-georgia-12-16-2026/event/0E006530A822D82E",
-      "desc": "Atlanta Symphony Hall · Classical"
-    },
-    {
-      "id": "fox-Z7r9jZ1A7OPak",
+      "id": "fox-Z7r9jZ1A7OPaa",
       "title": "🎭 Mrs. Doubtfire (Touring)",
-      "start": "2026-12-17T00:30:00Z",
+      "start": "2026-12-18T00:30:00Z",
       "category": "musical",
       "source": "Ticketmaster",
       "url": "https://www.ticketmaster.com/mrs-doubtfire-touring-tickets/artist/3007777",
