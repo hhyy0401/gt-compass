@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T13:55:29.715Z",
+  "fetchedAt": "2026-12-20T14:10:18.417Z",
   "sourceStatus": {
     "braves": "ok (0)",
     "aso": "ok (26)",
@@ -10,9 +10,9 @@
   "count": 52,
   "events": [
     {
-      "id": "fox-Z7r9jZ1A7OPa7",
+      "id": "fox-Z7r9jZ1A7OwPs",
       "title": "🎭 Mrs. Doubtfire (Touring)",
-      "start": "2026-12-19T19:00:00Z",
+      "start": "2026-12-20T18:00:00Z",
       "category": "musical",
       "source": "Ticketmaster",
       "url": "https://www.ticketmaster.com/mrs-doubtfire-touring-tickets/artist/3007777",
