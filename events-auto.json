@@ -1,23 +1,14 @@
 {
-  "fetchedAt": "2026-12-20T14:10:18.417Z",
+  "fetchedAt": "2026-12-21T17:42:04.297Z",
   "sourceStatus": {
     "braves": "ok (0)",
     "aso": "ok (26)",
-    "musical": "ok (7)",
+    "musical": "ok (6)",
     "high": "ok (11)",
     "kpop": "ok (8)"
   },
-  "count": 52,
+  "count": 51,
   "events": [
-    {
-      "id": "fox-Z7r9jZ1A7OwPs",
-      "title": "🎭 Mrs. Doubtfire (Touring)",
-      "start": "2026-12-20T18:00:00Z",
-      "category": "musical",
-      "source": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/mrs-doubtfire-touring-tickets/artist/3007777",
-      "desc": "Fox Theatre Atlanta"
-    },
     {
       "id": "aso-vvG1zZ_1Mjd1Ap",
       "title": "🎻 Sounds of the Season",
